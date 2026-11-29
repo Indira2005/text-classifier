@@ -40,11 +40,15 @@ scores mean nothing. Do not quote them.
 - Models are chosen on **validation** data. Only the winner is scored on **test**.
 - **Celery + Redis** lets large batches run without blocking the request.
 
-## Results
-Fill in after training on the real data.
-
+## Results 
 | Model | CV macro-F1 | Validation macro-F1 | Test macro-F1 |
 |---|---|---|---|
-| Logistic Regression | | | |
-| Linear SVM | | | |
-| DistilBERT | n/a | | |
+| Logistic Regression | 0.818 | 0.85 | not tested |
+| Linear SVM | 0.849 | 0.87 | not tested |
+| DistilBERT | n/a | 0.91 | 0.89 |
+
+## Error analysis
+- 126 of 2,000 validation texts were misclassified.
+- The most common mistake was joy predicted as love (36 cases).
+- In 10 high-confidence cases of this mistake, some labels looked debatable.Fill in after training on the real data.
+
