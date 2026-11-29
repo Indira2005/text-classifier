@@ -1,0 +1,15 @@
+scikit-learn
+pandas
+matplotlib
+joblib
+datasets
+torch
+transformers
+shap
+mlflow
+fastapi
+uvicorn[standard]
+pydantic
+celery[redis]
+pytest
+httpx
